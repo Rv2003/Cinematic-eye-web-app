@@ -9,3 +9,15 @@ Feature: Booking form validation
     Then the booking summary shows "Graduation"
     When I request an OTP without entering an email address
     Then the email validation message is displayed
+
+  Scenario Outline: Visitor can switch between available photography session types
+    Given I open the booking page
+    When I choose the "<session>" session
+    Then the booking summary shows "<session>"
+
+    Examples:
+      | session    |
+      | Portrait   |
+      | Graduation |
+      | Event      |
+      | Film       |
