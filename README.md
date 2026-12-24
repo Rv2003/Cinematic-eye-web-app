@@ -1,6 +1,14 @@
 # Cinematic Eye
 
 Cinematic Eye is a film and photography studio website where clients can explore the studio's work, meet the team, and request a booking. Administrators use a protected dashboard to review bookings and manage gallery photos and team-member profiles.
+## Original Repositories
+
+This project was originally developed in two separate repositories, which were merged into this one for submission with their full commit history preserved:
+
+| Part     | Original repository |
+|----------|---------------------|
+| Backend  | [cinematic-eye-backend](https://github.com/Rv2003/cinematic-eye-backend) |
+| Frontend | [cinematic-eye-webpage](https://github.com/Rv2003/cinematic-eye-webpage) |
 
 ## Features
 
@@ -322,14 +330,7 @@ in Windows Task Manager and database load in the database provider's metrics.
 |-----------------|---------------------|
 | `npm start`     | Start the server    |
 
-## Original Repositories
 
-This project was originally developed in two separate repositories, which were merged into this one for submission with their full commit history preserved:
-
-| Part     | Original repository |
-|----------|---------------------|
-| Backend  | [cinematic-eye-backend](https://github.com/Rv2003/cinematic-eye-backend) |
-| Frontend | [cinematic-eye-webpage](https://github.com/Rv2003/cinematic-eye-webpage) |
 ## Author
 
 **Rusiru Vinvidu**  
